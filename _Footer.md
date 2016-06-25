@@ -1,1 +1,1 @@
-' antstudio - www.2ant.net'
+antstudio - www.2ant.net
